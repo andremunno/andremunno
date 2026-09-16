@@ -29,11 +29,6 @@ A performance-engineering study of numerical integration in C using OpenMP. The 
 
 `C` `OpenMP` `SIMD` `CMake` `HPC` `Benchmarking` `Python`
 
-### 🧬 [CosMx Lite](https://github.com/andremunno/CosMx_Lite)
-Tools and workflows for exploring large-scale spatial transcriptomics data generated with the CosMx Spatial Molecular Imager, designed to make downstream analysis more accessible outside dedicated HPC environments.
-
-`R` `Spatial Transcriptomics` `Computational Biology` `Data Analysis` `Seurat`
-
 ### 🔢 [Numerical Mathematics](https://github.com/andremunno/MateNumerica)
 A collection of MATLAB implementations and numerical experiments covering core numerical-analysis methods, connecting mathematical theory with computational examples.
 
