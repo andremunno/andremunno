@@ -49,7 +49,7 @@ pandas · scikit-learn · Matplotlib · statistical modelling
 OpenMP · SIMD · parallel computing · performance benchmarking
 
 **Engineering tools**  
-Git · CMake · Linux · Bash · LaTeX
+Git · CMake · LaTeX
 
 ## 🎓 Background
 
