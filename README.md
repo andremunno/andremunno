@@ -1,66 +1,25 @@
-# Hi, I'm Andrea Munno 👋
+# Hi, I'm Andrea
 
-**Mathematical Engineering · Scientific Computing · Numerical Methods · Machine Learning**
+I'm a master's student in Computational Science and Engineering at EPFL. Before that I did my bachelor's in Mathematical Engineering at Politecnico di Milano.
 
-I am interested in turning mathematical models into reliable computational tools for real-world problems. My work spans **numerical PDEs, finite element methods, scientific machine learning, high-performance computing, medical imaging, and data analysis**, with a particular interest in applications where mathematics and computation can have measurable impact.
+Most of my work is numerical. I solve PDEs with finite elements, write solvers, and spend a fair amount of time figuring out why they don't converge. More recently I've been getting into machine learning, especially where it meets simulation.
 
-## 🔬 What I work on
+What I enjoy most is when the math ends up being used by someone. Right now I'm particularly curious about digital twins in medicine.
 
-- **Scientific Computing & Numerical PDEs** — finite element methods, nonlinear solvers, numerical analysis
-- **Machine Learning & Statistical Modelling** — data-driven modelling, inference, optimization
-- **Biomedical Computing** — medical imaging, deformable registration, treatment-response analysis
-- **High-Performance Computing** — parallel programming, OpenMP, SIMD, benchmarking and performance engineering
-- **Applied Mathematics** — inverse problems, computational modelling and solver robustness
+## Things I've worked on
 
-## 🚀 Selected work
+**Adaptive proton therapy (IEO, bachelor thesis)**
+Together with the proton therapy team at the European Institute of Oncology in Milan, I built a Python pipeline that tracks how a patient's anatomy and dose change during treatment. It registers the daily scans to the planning CT, propagates the contours and computes a few indicators that help clinicians decide whether the plan needs to be adapted. Built on SimpleITK and pydicom.
 
-### 🌊 Non-Newtonian Flow Simulation
-Research on finite-element discretizations of nonlinear incompressible flow models, with a focus on the robustness and convergence of nonlinear iterative solvers across shear-thinning and shear-thickening regimes.
+**Non-Newtonian flows (MOX, Politecnico di Milano)**
+Research on finite element methods for p-Stokes problems. I compared Newton and Kačanov iterations and looked at how robust they stay as the fluid goes from shear-thinning to shear-thickening. Written in FEniCS, with PETSc underneath.
 
-`FEM` `Nonlinear PDEs` `FEniCS` `PETSc` `Newton methods` `Kačanov iteration` `Numerical Analysis`
+**[OpenMP π approximation](https://github.com/andremunno/openmp-pi-approximation)**
+A small project I used to learn performance engineering properly. It computes π by numerical integration in C, parallelizes the computation with OpenMP and SIMD, and measures how well it scales. The benchmarks are scripted, so you can rerun them yourself.
 
-### 🩻 Adaptive Proton Therapy
-Computational work developed in collaboration with the **IEO Proton Center** on methods for monitoring anatomical and dosimetric changes during proton therapy. The pipeline combines medical-image registration, structure propagation, dose-volume analysis and quantitative indicators for treatment adaptation.
+**[MateNumerica](https://github.com/andremunno/MateNumerica)**
+MATLAB implementations of standard numerical analysis methods, plus small experiments to see how they behave in practice.
 
-`Python` `SimpleITK` `pydicom` `Medical Imaging` `Deformable Registration` `DICOM` `Dose Analysis`
+## Get in touch
 
-### ⚡ [OpenMP π Approximation](https://github.com/andremunno/openmp-pi-approximation)
-A performance-engineering study of numerical integration in C using OpenMP. The project includes serial and parallel implementations, SIMD vectorization, strong-scaling experiments, automated benchmarking and reproducibility tooling.
-
-`C` `OpenMP` `SIMD` `CMake` `HPC` `Benchmarking` `Python`
-
-### 🔢 [Numerical Mathematics](https://github.com/andremunno/MateNumerica)
-A collection of MATLAB implementations and numerical experiments covering core numerical-analysis methods, connecting mathematical theory with computational examples.
-
-`MATLAB` `Numerical Analysis` `Scientific Computing`
-
-## 🛠 Technical toolkit
-
-**Programming**  
-Python · C · C++ · MATLAB · R
-
-**Scientific computing**  
-NumPy · SciPy · FEniCS · PETSc · SimpleITK · pydicom
-
-**Machine learning & data**  
-pandas · scikit-learn · Matplotlib · statistical modelling
-
-**High-performance computing**  
-OpenMP · SIMD · parallel computing · performance benchmarking
-
-**Engineering tools**  
-Git · CMake · LaTeX
-
-## 🎓 Background
-
-My background is in **Mathematical Engineering at Politecnico di Milano**, where I have focused on numerical mathematics, scientific computing and computational applications in engineering and healthcare.
-
-I enjoy projects that sit between **mathematical modelling, software implementation and real-world application** — especially when they require understanding both the theory behind an algorithm and the computational choices needed to make it useful in practice.
-
-## 📫 Connect
-
-- GitHub: [@andremunno](https://github.com/andremunno)
-
----
-
-*Interested in scientific computing, numerical methods, ML and R&D-oriented engineering projects.*
+If you're working on something related, I'd be happy to hear about it. You can find me here on GitHub as [@andremunno](https://github.com/andremunno).
